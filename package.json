@@ -22,7 +22,7 @@
   "dependencies": {
     "@simplewebauthn/server": "^14.1.0",
     "acme-client": "^5.4.0",
-    "js-yaml": "^5.5.0",
+    "js-yaml": "^5.5.1",
     "mmdb-lib": "^3.0.5",
     "openid-client": "^6.9.1",
     "sequelize": "^6.37.8",
