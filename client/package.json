@@ -26,7 +26,7 @@
     "@simplewebauthn/browser": "^14.2.0",
     "codemirror": "^6.0.2",
     "flag-icons": "^7.8.0",
-    "lucide-react": "^1.90.0",
+    "lucide-react": "^1.91.0",
     "prettier": "^3.10.2",
     "qrcode": "^1.5.4",
     "react": "^19.3.0",
